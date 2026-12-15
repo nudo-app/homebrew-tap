@@ -1,25 +1,25 @@
 class Nudod < Formula
   desc "nudod, the server of nudo: the one process that writes the SQLite database and serves the HTTP API."
   homepage "https://github.com/nudo-app/nudo"
-  version "0.2.0"
+  version "0.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/nudo-app/nudo/releases/download/v0.2.0/nudod-aarch64-apple-darwin.tar.xz"
-      sha256 "3fc1f88333a96bed4c74d6d49c095303909f8951b00d7329f981ea8d0e33fecd"
+      url "https://github.com/nudo-app/nudo/releases/download/v0.3.0/nudod-aarch64-apple-darwin.tar.xz"
+      sha256 "4b3de5205b9215bd0d26bf38c22ae2162d35cbaf99a56bc378c80889259279bf"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nudo-app/nudo/releases/download/v0.2.0/nudod-x86_64-apple-darwin.tar.xz"
-      sha256 "3a60faaa315f67888f6480d65ea3dc3e1b483ff0ca8c44fbaf5ab06a5133bff9"
+      url "https://github.com/nudo-app/nudo/releases/download/v0.3.0/nudod-x86_64-apple-darwin.tar.xz"
+      sha256 "b9803558c18d13e9cb4c9fb4fbfd0a0ac77f24221bd46e33c466d22a701c556c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/nudo-app/nudo/releases/download/v0.2.0/nudod-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "66ef686b9cecddf98cabbd9af2e6876fed69187a918b95129a340bf7076898ed"
+      url "https://github.com/nudo-app/nudo/releases/download/v0.3.0/nudod-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "7963f39303ddc7e6020e6dc746adac7566840fc8765b4334e49abe9ceb355684"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nudo-app/nudo/releases/download/v0.2.0/nudod-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "c40c0e2dbac3228fc2d093f29716bce91e42f0f0dd0bd33c18ba1a5ece5466b8"
+      url "https://github.com/nudo-app/nudo/releases/download/v0.3.0/nudod-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "10b67b3d87b3e4d90bf42ec3b7a1227daa875f91231dc9199616ca6cc3a421d2"
     end
   end
   license "AGPL-3.0-or-later"
