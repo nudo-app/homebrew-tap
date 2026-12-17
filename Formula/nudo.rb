@@ -1,25 +1,25 @@
 class Nudo < Formula
-  desc "nudo, a to-do list that lives where you work: one per repo or directory, from the terminal and for AI agents."
+  desc "Task management for people, agents and software factories: a CLI, a terminal UI and a self-hosted server."
   homepage "https://github.com/nudo-app/nudo"
-  version "0.4.0"
+  version "0.4.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/nudo-app/nudo/releases/download/v0.4.0/nudo-aarch64-apple-darwin.tar.xz"
-      sha256 "e109d198565fb47c2777411a12760e388464da69632b470787a7478d229bba14"
+      url "https://github.com/nudo-app/nudo/releases/download/v0.4.1/nudo-aarch64-apple-darwin.tar.xz"
+      sha256 "c43af5454f9a88af328ed9ef464d6ce6779cf28467e3ac63aa67df85cc4b5a86"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nudo-app/nudo/releases/download/v0.4.0/nudo-x86_64-apple-darwin.tar.xz"
-      sha256 "195f8833e70841ea5dbf3d6b2820c1744c98915586c7d483e64ea36e871b1849"
+      url "https://github.com/nudo-app/nudo/releases/download/v0.4.1/nudo-x86_64-apple-darwin.tar.xz"
+      sha256 "5a3bfdea8d2751a75d02e4dae6644d375737fd6ce096e54275516a6c8950664b"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/nudo-app/nudo/releases/download/v0.4.0/nudo-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "551ace3b9a877591f154da5829865c5742fc156ce56924a721860dd9a138721c"
+      url "https://github.com/nudo-app/nudo/releases/download/v0.4.1/nudo-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "fb802111e45f976b1dcfcf9cf62cbec185f7731b45f9470224ae5ac7036a40e1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nudo-app/nudo/releases/download/v0.4.0/nudo-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "33b869191c068bd01bd5cdf6d03de38713c9899cd2374f31f081b16f790e1504"
+      url "https://github.com/nudo-app/nudo/releases/download/v0.4.1/nudo-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "b63cfdd851b3d996faa3363c4055939174204e0c90f63a66f128775883227ae2"
     end
   end
   license "AGPL-3.0-or-later"
