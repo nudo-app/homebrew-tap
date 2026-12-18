@@ -1,25 +1,25 @@
 class Nudo < Formula
   desc "Task management for people, agents and software factories: a CLI, a terminal UI and a self-hosted server."
   homepage "https://github.com/nudo-app/nudo"
-  version "0.4.1"
+  version "0.4.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/nudo-app/nudo/releases/download/v0.4.1/nudo-aarch64-apple-darwin.tar.xz"
-      sha256 "c43af5454f9a88af328ed9ef464d6ce6779cf28467e3ac63aa67df85cc4b5a86"
+      url "https://github.com/nudo-app/nudo/releases/download/v0.4.2/nudo-aarch64-apple-darwin.tar.xz"
+      sha256 "75768cff81d2086eb494413000dd9bc5e227eecfeadd026b7748ac28ba72435e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nudo-app/nudo/releases/download/v0.4.1/nudo-x86_64-apple-darwin.tar.xz"
-      sha256 "5a3bfdea8d2751a75d02e4dae6644d375737fd6ce096e54275516a6c8950664b"
+      url "https://github.com/nudo-app/nudo/releases/download/v0.4.2/nudo-x86_64-apple-darwin.tar.xz"
+      sha256 "cadd248777ec548b49305dfc1fa2da238ddda79dda1127bbd40d315aaf98a171"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/nudo-app/nudo/releases/download/v0.4.1/nudo-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "fb802111e45f976b1dcfcf9cf62cbec185f7731b45f9470224ae5ac7036a40e1"
+      url "https://github.com/nudo-app/nudo/releases/download/v0.4.2/nudo-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "461b1d820a5453b12dce0004e521e3bd3d97984fdbdeca966c2c3d01e950ff32"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/nudo-app/nudo/releases/download/v0.4.1/nudo-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "b63cfdd851b3d996faa3363c4055939174204e0c90f63a66f128775883227ae2"
+      url "https://github.com/nudo-app/nudo/releases/download/v0.4.2/nudo-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "e8725b1c59974596d2d433a909337ac2fb8ce351b9483c276daf2c758a4afec4"
     end
   end
   license "AGPL-3.0-or-later"
